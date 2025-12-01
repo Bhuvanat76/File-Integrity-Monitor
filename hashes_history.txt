@@ -1,0 +1,7 @@
+2025-11-30T21:40:06.580365 | /home/bhuvi/FileIntegrityMonitor/example_files/test1.txt | 77859cce10d1487078b6abcce5e6c5f8861cb513797c5baaa18ee19cd302d596 -> c86d8cdff6a99e9d737da912993f9ac3f3f58ae8dc52b12d26a4388b9903ff5e
+2025-11-30T21:41:29.115010 | /home/bhuvi/FileIntegrityMonitor/example_files/newfile.txt | <new> -> a7b09541b86b81738ce37c6eac74da3845459298849a6e7dd52ad359e214d6c9
+2025-11-30T21:44:27.733614 | /home/bhuvi/FileIntegrityMonitor/example_files/newfile.txt | a7b09541b86b81738ce37c6eac74da3845459298849a6e7dd52ad359e214d6c9 -> <deleted>
+2025-11-30T21:59:30.251806 | /home/bhuvi/FileIntegrityMonitor/example_files/newfile.txt | <new> -> f65d59af684c67ed7e0e1fe91142f3929e65c4e9944c4052d9d236ac2c864635
+2025-11-30T22:01:03.474225 | /home/bhuvi/FileIntegrityMonitor/example_files/newfile.txt | f65d59af684c67ed7e0e1fe91142f3929e65c4e9944c4052d9d236ac2c864635 -> 74f6cda2d0b7d8f7c00f7f74f5bf8a0e4670c5fdcc0af4452649c6b6dd72e577
+2025-11-30T22:03:25.063045 | /home/bhuvi/FileIntegrityMonitor/example_files/test1.txt | c86d8cdff6a99e9d737da912993f9ac3f3f58ae8dc52b12d26a4388b9903ff5e -> c639861b3b3089baf3501144b3d3d4e3fe2c81050a43deb3d5d82be6cc68c576
+2025-11-30T22:03:41.529768 | /home/bhuvi/FileIntegrityMonitor/example_files/newfile.txt | 74f6cda2d0b7d8f7c00f7f74f5bf8a0e4670c5fdcc0af4452649c6b6dd72e577 -> <deleted>
